@@ -1,4 +1,4 @@
-# SUMI FLIGHT — Alpha 0.3
+# SUMI FLIGHT — Alpha 0.2
 
 A browser-based Three.js flight-simulator prototype.
 
