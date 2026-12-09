@@ -1,26 +1,30 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<meta name="theme-color" content="#071522"><title>SUMI FLIGHT | Flight Deck</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#071522">
+<meta name="description" content="PRO FLIGHT SIMULATOR — take the controls of a passenger jet in a detailed browser flight simulation.">
+<title>PRO FLIGHT SIMULATOR | Flight Deck</title>
 <link rel="stylesheet" href="./styles.css">
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"}}</script>
 </head>
 <body>
 <div id="sim"></div><div class="shade"></div>
 <header class="topbar">
- <div class="brand"><div class="mark">S</div><div><b>SUMI FLIGHT</b><small>FLIGHT DECK · ALPHA 0.2</small></div></div>
- <div class="top-center"><i></i> FREE FLIGHT <span>•</span> NEPAL REGION</div>
- <button id="pauseBtn" class="top-btn">Ⅱ</button>
+ <div class="brand"><div class="mark">P</div><div><b>PRO FLIGHT SIMULATOR</b><small>FLIGHT DECK · EARLY ACCESS</small></div></div>
+ <div class="top-center"><i></i> FREE FLIGHT <span>•</span> RUNWAY 09 / 27</div>
+ <button id="pauseBtn" class="top-btn" aria-label="Pause flight">Ⅱ</button>
 </header>
 <section id="welcome" class="welcome">
- <div class="kicker">FLIGHT SIMULATION / 001</div><h1>BEYOND<br><em>THE HORIZON.</em></h1>
- <p>Take command of a passenger jet. Explore a mountain coastline and learn the rhythm of flight.</p>
+ <div class="kicker">BROWSER FLIGHT SIMULATION / 001</div>
+ <h1>TAKE THE<br><em>CONTROLS.</em></h1>
+ <p>Command a passenger jet, taxi onto the runway and take to the skies. This early build focuses on the aircraft, runway and core flight experience.</p>
  <div class="actions"><button id="startBtn" class="primary">ENTER FLIGHT <span>↗</span></button><button id="controlsBtn" class="outline">FLIGHT CONTROLS</button></div>
- <div class="foot"><span>FREE FLIGHT</span><span>THREE-DIMENSIONAL ENVIRONMENT</span><span>ALPHA BUILD 0.2</span></div>
+ <div class="foot"><span>PASSENGER JET</span><span>DETAILED RUNWAY</span><span>PC + MOBILE</span></div>
 </section>
 <section id="controlsPanel" class="modal hidden"><button class="x" id="closeControls">×</button><div class="kicker">FLIGHT MANUAL</div><h2>CONTROLS</h2><div class="keys">
-<span>W / S</span><b>Pitch up / down</b><span>A / D</span><b>Roll left / right</b><span>Q / E</span><b>Yaw left / right</b><span>SHIFT / CTRL</span><b>Throttle up / down</b><span>G</span><b>Landing gear</b><span>F</span><b>Flaps cycle</b><span>B</span><b>Brakes</b><span>C</span><b>Camera mode</b><span>P / ESC</span><b>Pause</b><span>R</span><b>Reset flight</b>
+<span>W / S</span><b>Pitch up / down</b><span>A / D</span><b>Roll left / right</b><span>Q / E</span><b>Rudder / ground steering</b><span>SHIFT / CTRL</span><b>Throttle up / down</b><span>G</span><b>Landing gear</b><span>F</span><b>Flaps cycle</b><span>B</span><b>Parking brake</b><span>C</span><b>Camera mode</b><span>P / ESC</span><b>Pause</b><span>R</span><b>Reset flight</b>
 </div></section>
 <section id="pausePanel" class="modal hidden"><div class="kicker">FLIGHT INTERRUPTED</div><h2>PAUSED</h2><button id="resumeBtn" class="primary">RESUME FLIGHT</button><button id="resetBtn" class="outline">RESET AIRCRAFT</button></section>
 <aside id="hud" class="hud hidden">
@@ -30,7 +34,7 @@
   <div class="readout"><small>VERTICAL SPEED</small><strong id="vspeed">+000</strong><em>FT/MIN</em></div>
  </div>
  <div class="right-readouts"><div class="hdg"><small>HEADING</small><strong id="heading">000°</strong></div>
-  <div class="rowstat"><span>THROTTLE</span><b id="throttle">45%</b></div><div class="rowstat"><span>FLAPS</span><b id="flaps">0°</b></div><div class="rowstat"><span>GEAR</span><b id="gear">DOWN</b></div><div class="rowstat"><span>FLIGHT</span><b id="flightState">GROUND</b></div>
+  <div class="rowstat"><span>THROTTLE</span><b id="throttle">42%</b></div><div class="rowstat"><span>FLAPS</span><b id="flaps">0°</b></div><div class="rowstat"><span>GEAR</span><b id="gear">DOWN</b></div><div class="rowstat"><span>FLIGHT</span><b id="flightState">GROUND</b></div>
  </div>
  <div class="reticle">+</div><div class="hint">C CAMERA <i>·</i> P PAUSE <i>·</i> R RESET</div>
 </aside>
@@ -38,6 +42,6 @@
  <div class="dpad"><button data-key="KeyW">▲</button><div><button data-key="KeyA">◀</button><button data-key="KeyD">▶</button></div><button data-key="KeyS">▼</button></div>
  <div class="mobile-right"><button data-key="ShiftLeft">THR +</button><button data-key="ControlLeft">THR −</button><button id="mobileGear">GEAR</button><button id="mobileCam">CAM</button></div>
 </div>
-<div id="loading" class="loading"><div class="spinner"></div><span>PREPARING FLIGHT DECK</span></div>
+<div id="loading" class="loading"><div class="spinner"></div><span>INITIALISING PRO FLIGHT SIMULATOR</span></div>
 <script type="module" src="./main.js"></script>
 </body></html>
